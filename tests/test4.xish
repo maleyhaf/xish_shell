@@ -1,0 +1,3 @@
+sources = *.c
+headers = *.h
+echo ${sources} ${headers}

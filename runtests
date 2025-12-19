@@ -1,0 +1,26 @@
+#!/bin/sh
+
+#
+# Simple test harness for "xish" shell
+#
+
+for file in tests/test*.xish
+do
+	output_file="${file%.xish}.output"
+	expected_file="${file%.xish}.expected"
+	echo "Testing ${file}"
+	./xish "${file}" -o "${output_file}"
+
+	#  remove PID lines from output and expected files
+	sed -i -E 's/\([0-9]{2,}\)/(PID)/g' "$output_file"
+	sed -i -E 's/\([0-9]{2,}\)/(PID)/g' "$expected_file"
+	if diff -q "$expected_file" "$output_file" > /dev/null; then
+	echo "PASS: $file"
+	else
+	echo "FAIL: $file"
+	diff "$expected_file" "$output_file"
+	fi
+	echo "-------------------------"
+
+done
+

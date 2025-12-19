@@ -1,0 +1,16 @@
+Job(1) of Child(PID) started
+Job(2) of Child(PID) started
+Job(3) of Child(PID) started
+hi this is testing
+Child(PID) exited -- success (0)
+is this still testing
+Child(PID) exited -- success (0)
+time is still going
+Child(PID) exited -- success (0)
+im going to sleep and wait
+Child(PID) exited -- success (0)
+Child(PID) exited -- success (0)
+Child(PID) exited -- success (0)
+Child(PID) exited -- success (0)
+should be done now
+Child(PID) exited -- success (0)

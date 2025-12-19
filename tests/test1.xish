@@ -1,0 +1,4 @@
+animal = cat
+food = fish
+message = The ${animal} likes ${food}
+echo ${message}

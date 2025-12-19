@@ -1,0 +1,2 @@
+files = *.c
+echo ${files} | tr a-z A-Z | rev

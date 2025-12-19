@@ -1,0 +1,9 @@
+./timedQuietCountdown 15 &
+./timedQuietCountdown 10 &
+./timedQuietCountdown 10 &
+echo hi this is testing
+echo is this still testing
+echo time is still going
+echo im going to sleep and wait
+sleep 15 
+echo should be done now
